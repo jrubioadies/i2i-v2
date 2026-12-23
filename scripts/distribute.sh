@@ -19,6 +19,7 @@ BUILD_DIR="${PROJECT_DIR}/build"
 SCHEME="i2i"
 BUNDLE_ID="com.i2i.app"
 RELEASE_NOTES="${1:-v3.1 — Conversaciones independientes}"
+GOOGLE_SERVICE_INFO_PLIST="${IOS_DIR}/i2i/App/GoogleService-Info.plist"
 
 # Check prerequisites
 echo -e "${YELLOW}[1/5] Verificando requisitos previos...${NC}"
@@ -39,9 +40,14 @@ if ! command -v firebase &> /dev/null; then
 fi
 
 # Check for required environment variables
+if [ -z "$FIREBASE_APP_ID" ] && [ -f "$GOOGLE_SERVICE_INFO_PLIST" ]; then
+    FIREBASE_APP_ID="$(/usr/libexec/PlistBuddy -c 'Print :GOOGLE_APP_ID' "$GOOGLE_SERVICE_INFO_PLIST" 2>/dev/null || true)"
+fi
+
 if [ -z "$FIREBASE_APP_ID" ]; then
     echo -e "${RED}Error: FIREBASE_APP_ID environment variable not set${NC}"
     echo -e "${YELLOW}Set it with: export FIREBASE_APP_ID='...'${NC}"
+    echo -e "${YELLOW}Or add GoogleService-Info.plist at ${GOOGLE_SERVICE_INFO_PLIST}${NC}"
     exit 1
 fi
 

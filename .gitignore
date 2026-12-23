@@ -1,1 +1,4 @@
 openclaw/
+
+# Configuración de Firebase: contiene la clave de API del proyecto; no va al repo público
+ios/i2i/App/GoogleService-Info.plist

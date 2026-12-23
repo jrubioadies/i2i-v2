@@ -5,6 +5,11 @@ options:
     iOS: "16.0"
   xcodeVersion: "15"
 
+packages:
+  FirebaseSDK:
+    url: https://github.com/firebase/firebase-ios-sdk
+    from: 12.12.0
+
 settings:
   base:
     SWIFT_VERSION: "5.9"
@@ -14,10 +19,14 @@ targets:
   i2i:
     type: application
     platform: iOS
+    dependencies:
+      - package: FirebaseSDK
+        product: FirebaseAnalytics
     sources:
       - i2i
     resources:
       - i2i/Assets.xcassets
+      - i2i/App/GoogleService-Info.plist
     info:
       path: i2i/Info.plist
       properties:

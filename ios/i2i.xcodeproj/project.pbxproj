@@ -26,6 +26,7 @@
 		745F686C122C11A881C82ABF /* QRCodeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 378526B7A2B475B185E454ED /* QRCodeView.swift */; };
 		792E6871814D44D11F9C9802 /* MessagingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 090C1685FDFE694BAEB2FD68 /* MessagingViewModel.swift */; };
 		7D290A2627D91EF94F51D8D9 /* PeersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A96F4F0DA5F8B28532300265 /* PeersView.swift */; };
+		8040CDA9FC312A9710EEB993 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = CBE843B5B91FEB1031BC66E7 /* FirebaseAnalytics */; };
 		86B7CFC14071AA8A1029429F /* AppEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = E591E27E59CDB3AFD319DCF5 /* AppEnvironment.swift */; };
 		A03A99CB2300FA0B55E739A7 /* IdentityViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 781E2A49D6031970FB27B7F8 /* IdentityViewModel.swift */; };
 		A28D906A2B6DA8CE7F1E5F4C /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5F8B56054D3A84DD726B4B4 /* RootView.swift */; };
@@ -34,6 +35,7 @@
 		BB75594FFB449A41928034DE /* LocalMessageRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91654BB88EA6605B74CFF262 /* LocalMessageRepository.swift */; };
 		C5D801012D2E300A8F155FF4 /* PairingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2AF8CF9CA2A8B333E7910F8 /* PairingService.swift */; };
 		CA332CF5D6BA18FE77A5B6D3 /* TransportProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B64134E14EF47578D320A14 /* TransportProtocol.swift */; };
+		CE2B62A14CD02D974013E80A /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 978F5EC04FD7897FCA2E91A5 /* GoogleService-Info.plist */; };
 		CFC4CCD87BC0E08EA1CF5D3E /* Conversation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69201EA6F0F62AD59C09DFAB /* Conversation.swift */; };
 		D03F7D3CACD8D4DC38CAA604 /* MessageEncryptionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 261EFC818ADE250947746E30 /* MessageEncryptionService.swift */; };
 		D1949FB723739A8748AF52A8 /* i2iApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 802D56BDE5BE8A8EA28CDBD3 /* i2iApp.swift */; };
@@ -65,7 +67,7 @@
 		4FDCCE2478BBE5DB6AB1CF53 /* LocalIdentityRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalIdentityRepository.swift; sourceTree = "<group>"; };
 		50C861900F6F38D128CF66FE /* PairingPayload.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PairingPayload.swift; sourceTree = "<group>"; };
 		56606A862C3A3A1317665C49 /* MessagingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessagingView.swift; sourceTree = "<group>"; };
-		604F68AAA78CC39A64E94158 /* i2i.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = i2i.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		604F68AAA78CC39A64E94158 /* i2i.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = i2i.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		606B8B47883798C8861EC385 /* MessageRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageRepository.swift; sourceTree = "<group>"; };
 		645D0CD264A231AADEC52DA9 /* PairingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PairingView.swift; sourceTree = "<group>"; };
 		69201EA6F0F62AD59C09DFAB /* Conversation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Conversation.swift; sourceTree = "<group>"; };
@@ -76,6 +78,7 @@
 		802D56BDE5BE8A8EA28CDBD3 /* i2iApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = i2iApp.swift; sourceTree = "<group>"; };
 		91654BB88EA6605B74CFF262 /* LocalMessageRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalMessageRepository.swift; sourceTree = "<group>"; };
 		96AFE6B52010E0E237815EE6 /* Message.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Message.swift; sourceTree = "<group>"; };
+		978F5EC04FD7897FCA2E91A5 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
 		A10C166E3804C1CC8ED2D158 /* PeersViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PeersViewModel.swift; sourceTree = "<group>"; };
 		A26EB8FEDCCB9FD1D288DC27 /* PairingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PairingViewModel.swift; sourceTree = "<group>"; };
 		A96F4F0DA5F8B28532300265 /* PeersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PeersView.swift; sourceTree = "<group>"; };
@@ -89,6 +92,17 @@
 		E591E27E59CDB3AFD319DCF5 /* AppEnvironment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppEnvironment.swift; sourceTree = "<group>"; };
 		F0C27A1D140A88A8A0C2056E /* LocalPeerRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalPeerRepository.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		032AB91EA3A9FE5F182A176A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8040CDA9FC312A9710EEB993 /* FirebaseAnalytics in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		07AE62E0E48D316F6F8C4E98 /* Security */ = {
@@ -221,6 +235,7 @@
 			children = (
 				E591E27E59CDB3AFD319DCF5 /* AppEnvironment.swift */,
 				B8A676E28D9E60D35A3B7241 /* ContentView.swift */,
+				978F5EC04FD7897FCA2E91A5 /* GoogleService-Info.plist */,
 				802D56BDE5BE8A8EA28CDBD3 /* i2iApp.swift */,
 				D5F8B56054D3A84DD726B4B4 /* RootView.swift */,
 			);
@@ -274,6 +289,7 @@
 			buildPhases = (
 				B9928F016FF5A7CA98B0E4AC /* Sources */,
 				B48C38418D00203CDFC0C142 /* Resources */,
+				032AB91EA3A9FE5F182A176A /* Frameworks */,
 			);
 			buildRules = (
 			);
@@ -281,6 +297,7 @@
 			);
 			name = i2i;
 			packageProductDependencies = (
+				CBE843B5B91FEB1031BC66E7 /* FirebaseAnalytics */,
 			);
 			productName = i2i;
 			productReference = 604F68AAA78CC39A64E94158 /* i2i.app */;
@@ -294,11 +311,6 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
 				LastUpgradeCheck = 1500;
-				TargetAttributes = {
-					C2F71AB93B5A9F6B8BD8D2EF = {
-						DevelopmentTeam = 4GH5R96VHF;
-					};
-				};
 			};
 			buildConfigurationList = A3AF15574AEBFEA720347D92 /* Build configuration list for PBXProject "i2i" */;
 			developmentRegion = en;
@@ -309,6 +321,9 @@
 			);
 			mainGroup = 37056D328703E7788C459CA9;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				E58A38819557429B6D965C32 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 672D5CB5815D70F13AD070E0 /* Products */;
 			projectDirPath = "";
@@ -325,6 +340,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				03A2C3996B521DB7403A24F9 /* Assets.xcassets in Resources */,
+				CE2B62A14CD02D974013E80A /* GoogleService-Info.plist in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -440,6 +456,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = 4GH5R96VHF;
 				INFOPLIST_FILE = i2i/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -520,6 +537,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = 4GH5R96VHF;
 				INFOPLIST_FILE = i2i/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -553,6 +571,25 @@
 			defaultConfigurationName = Debug;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		E58A38819557429B6D965C32 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.12.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		CBE843B5B91FEB1031BC66E7 /* FirebaseAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E58A38819557429B6D965C32 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalytics;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 9E4DBA6F09ED64DB911F8267 /* Project object */;
 }
